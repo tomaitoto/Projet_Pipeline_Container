@@ -1,8 +1,8 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : ProDocker
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/<tomaitoto>/<https://github.com/tomaitoto/Projet_Pipeline_Container>
 
 <!-- Un tableau par rôle, séparés par un titre : chacun ne modifie que le sien, sans conflit avec les autres. -->
 
@@ -10,25 +10,25 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @imranbnsm | API | Imrane Benessam |
 
 ### Rôle 2 — Worker
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @Antoinegse | Worker | Antoine Gosse|
 
 ### Rôle 3 — Plateforme
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @LGUN33 | Plateforme | Louis Gun |
 
 ### Rôle 4 — CI & Ops
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @tomaitoto | CI & Ops | Pascal Chen|
 
 <!--
 Règles :
